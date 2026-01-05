@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\UnityProject\\Udemy Course - RPG New\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|c:\\unityproject\\udemy course - rpg new\\assets\\scripts\\player\\playerstates\\player_walljumpstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playerstates\\player_walljumpstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Player_WallJumpState.cs",
+              "DocumentMoniker": "C:\\UnityProject\\Udemy Course - RPG New\\Assets\\Scripts\\Player\\PlayerStates\\Player_WallJumpState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerStates\\Player_WallJumpState.cs",
+              "ToolTip": "C:\\UnityProject\\Udemy Course - RPG New\\Assets\\Scripts\\Player\\PlayerStates\\Player_WallJumpState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerStates\\Player_WallJumpState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T22:14:53.269Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
